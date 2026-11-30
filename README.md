@@ -4,7 +4,7 @@ A click-based arcade game built in Python with Pygame. Ducks fall from the sky, 
 
 ![Gameplay](docs/screenshots/gameplay.png)
 
-Built as the final project for **CS 110 at Binghamton University (Fall 2025)** by a team of four. It was organized around the **Model-View-Controller (MVC)** pattern.
+Built as the final project for **CS 110 at Binghamton University (Fall 2025)** by a team of three. It was organized around the **Model-View-Controller (MVC)** pattern.
 
 ## How to Play
 
@@ -69,6 +69,5 @@ Early screen designs compared with the finished game.
 ## Team
 
 - Anthony Casapulla
-- Hiroumi Shizuka
 - James Gorman
 - Thomas Kwiecien
